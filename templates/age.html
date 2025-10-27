@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #1f1f1f;
+            color: #fff;
+            padding-top: 50px;
+            font-family: 'Roboto', sans-serif;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+        }
+        .card {
+            background-color: #2a2a2a;
+            border: none;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+        .form-group label {
+            color: #d3d3d3;
+            font-weight: bold;
+        }
+        .btn-primary {
+            background-color: #17a2b8;
+            border-color: #17a2b8;
+        }
+        .btn-primary:hover {
+            background-color: #138496;
+            border-color: #138496;
+        }
+        #result {
+            margin-top: 20px;
+            font-weight: bold;
+            color: white;
+        }
+        .navbar {
+            background-color: #1f1f1f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center; /* Align navbar items to the center */
+            border-bottom: #007bff 2px solid;
+        }
+    
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 0;
+            display: inline-block; /* Ensure the ul takes only necessary width */
+            width: 100%; /* Occupy full width */
+            text-align: center; /* Center align the navbar items */
+        }
+    
+        .navbar ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+    
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            transition: all 0.3s ease;
+        }
+    
+        .navbar ul li a.active,
+        .navbar ul li a:hover {
+            color: #007bff;
+        }
+    
+        .content {
+            margin-top: 80px;
+            text-align: center;
+            padding: 20px;
+        }
+    
+        footer {
+            background-color: #1f1f1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            bottom: 0;
+            border-top: #007bff solid 2px;
+            position: fixed;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Diabetes Predictor</a></li>
+                <li><a href="bmi.html">BMI Calculator</a></li>
+                <li><a href="age.html" class="active">age Calculator</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+            </ul>
+        </nav>
+    </div>
+    <br>
+    <br>
+    <div class="container">
+        <h1 class="text-center mt-5">Age Calculator</h1>
+        <div class="card mt-5">
+            <div class="card-body">
+                <form id="ageForm">
+                    <div class="form-group">
+                        <label for="dob">Date of Birth:</label>
+                        <input type="date" id="dob" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Calculate Age</button>
+                </form>
+                <div id="result" class="mt-4"></div>
+            </div>
+        </div>
+    </div>
+    <div>
+        <footer>
+            <p>&copy; 2024 Developed by Subhan Mehmood</p>
+        </footer>
+    </div>
+
+
+
+
+    <script>
+        document.getElementById('ageForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            let dob = document.getElementById('dob').value;
+
+            if (dob) {
+                let dobDate = new Date(dob);
+                let today = new Date();
+                let age = today.getFullYear() - dobDate.getFullYear();
+                let monthDiff = today.getMonth() - dobDate.getMonth();
+                let dayDiff = today.getDate() - dobDate.getDate();
+
+                if (monthDiff < 0 || (monthDiff === 0 && dayDiff < 0)) {
+                    age--;
+                }
+
+                let result = `Your age is ${age} years.`;
+                document.getElementById('result').innerText = result;
+            } else {
+                alert("Please enter a valid date of birth!");
+            }
+        });
+    </script>
+</body>
+</html>

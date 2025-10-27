@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes Care Blogs</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1f1f1f;
+            color: #fff;
+            padding-top: 50px;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 40px;
+        }
+
+        .blog-heading {
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2.5rem;
+            color: #17a2b8;
+        }
+
+        .navbar {
+            background-color: #1f1f1f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center; /* Align navbar items to the center */
+            border-bottom: #007bff 2px solid;
+        }
+    
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 0;
+            display: inline-block; /* Ensure the ul takes only necessary width */
+            width: 100%; /* Occupy full width */
+            text-align: center; /* Center align the navbar items */
+        }
+    
+        .navbar ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+    
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            transition: all 0.3s ease;
+        }
+    
+        .navbar ul li a.active,
+        .navbar ul li a:hover {
+            color: #007bff;
+        }
+
+        .card {
+            background-color: #343a40;
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            color: #fff;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 300px; /* Set a fixed height for the card */
+            width: 100%; /* Ensure the card takes the full width of the column */
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 30px; /* Ensure space between cards */
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .card a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .card .feature-icon {
+            font-size: 4rem;
+            margin: 20px auto;
+            opacity: 0.8;
+        }
+
+        .card .card-body {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; /* Center content vertically */
+             flex-grow: 1; /*Allow the card body to take available space */
+        }
+
+        .card .card-title {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: #17a2b8;
+        }
+
+        .card .card-text {
+            color: #ccc;
+        }
+
+        footer {
+            background-color: #1f1f1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            border-top: #007bff solid 2px;
+        }
+
+        /* Ensure columns within the row are stretched */
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .col-md-3 {
+            display: flex;
+            align-items: stretch;
+            padding: 0 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Diabetes Predictor</a></li>
+                <li><a href="bmi.html">BMI Calculator</a></li>
+                <li><a href="age.html">age Calculator</a></li>
+                <li><a href="blog.html"class="active">Blogs</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+            </ul>
+        </nav>
+    </div>
+    <br>
+    <br>
+    <br>
+    <div class="container">
+        <h1 class="blog-heading">Diabetes Care Blogs</h1>
+        <div class="row">
+            <!-- Blog Card 1 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="precautions.html" target="_blank">
+                        <div class="feature-icon">🛡️</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Precautions Against Diabetes</h5>
+                            <p class="card-text">Learn about preventive measures for diabetes.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 2 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="healthy-eating.html" target="_blank">
+                        <div class="feature-icon">🍎</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Healthy Eating for Diabetes</h5>
+                            <p class="card-text">Discover healthy eating tips</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 3 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="exercise.html" target="_blank">
+                        <div class="feature-icon">🏋️</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Exercise and Diabetes</h5>
+                            <p class="card-text">Explore the benefits of exercise for diabetes.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 4 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="monitoring.html" target="_blank">
+                        <div class="feature-icon">🔬</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Monitoring Blood Glucose Levels</h5>
+                            <p class="card-text">Understand how to monitor glucose levels</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 5 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="type1.html" target="_blank">
+                        <div class="feature-icon">🧬</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Diabetes Type-1</h5>
+                            <p class="card-text">Learn about Type-1 diabetes and its management.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 6 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="type2.html" target="_blank">
+                        <div class="feature-icon">🧪</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Diabetes Type-2</h5>
+                            <p class="card-text">Discover and learn about nuances of Type-2 diabetes.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 7 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="gestational.html" target="_blank">
+                        <div class="feature-icon">🤰</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Gestational Diabetes</h5>
+                            <p class="card-text">Find out about gestational diabetes</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 8 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="dietplans.html" target="_blank">
+                        <div class="feature-icon">📋</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Diet Plans</h5>
+                            <p class="card-text">Get personalized diet plans for diabetes management.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 9 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="complications.html" target="_blank">
+                        <div class="feature-icon">⚕️</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Managing Diabetes Complications</h5>
+                            <p class="card-text">Understand diabetes complications.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 10 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="medications.html" target="_blank">
+                        <div class="feature-icon">💊</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Medications for Diabetes</h5>
+                            <p class="card-text">Learn about the medications.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 11 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="mental-health.html" target="_blank">
+                        <div class="feature-icon">🧠</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Diabetes and Mental Health</h5>
+                            <p class="card-text">Understanding of mental health aspects.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Blog Card 12 -->
+            <div class="col-md-3 mb-4">
+                <div class="card">
+                    <a href="innovations.html" target="_blank">
+                        <div class="feature-icon">💡</div>
+                        <div class="card-body">
+                            <h5 class="card-title">Innovations in Diabetes Treatment</h5>
+                            <p class="card-text">Explore innovations in diabetes treatment.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        &copy; 2024 Diabetes Care Blogs. All rights reserved.
+    </footer>
+
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

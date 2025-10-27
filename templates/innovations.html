@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Innovations in Diabetes Treatment</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1f1f1f;
+            color: #fff;
+            padding-top: 50px;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 40px;
+        }
+        .blog-heading {
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2.5rem;
+            color: #17a2b8;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .feature-icon {
+            font-size: 4rem;
+            margin: 20px auto;
+            opacity: 0.8;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .feature-icon:hover {
+            transform: scale(1.1);
+            opacity: 1;
+        }
+        .row .col-md-6 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .text-left {
+            text-align: left;
+        }
+        .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .text-left,
+        .row:nth-of-type(even) .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .feature-icon {
+            order: 1;
+            text-align: left;
+        }
+        .row:nth-of-type(even) .text-right {
+            order: 0;
+        }
+        .blog img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .blog img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #1f1f1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            border-top: #007bff solid 2px;
+        }
+        .navbar {
+            background-color: #1f1f1f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center; /* Align navbar items to the center */
+            border-bottom: #007bff 2px solid;
+        }
+    
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 0;
+            display: inline-block; /* Ensure the ul takes only necessary width */
+            width: 100%; /* Occupy full width */
+            text-align: center; /* Center align the navbar items */
+        }
+    
+        .navbar ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+    
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            transition: all 0.3s ease;
+        }
+    
+        .navbar ul li a.active,
+        .navbar ul li a:hover {
+            color: #007bff;
+        }
+        h2 {
+            color: #17a2b8;
+            font-size: 1.75rem;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        p, ul {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Diabetes Predictor</a></li>
+                <li><a href="bmi.html">BMI Calculator</a></li>
+                <li><a href="age.html">Age Calculator</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+            </ul>
+        </nav>
+    </div>
+    <br>
+    <br>
+    <div class="container">
+        <h1 class="blog-heading">Innovations in Diabetes Treatment</h1>
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Advanced Insulin Delivery Systems</h2>
+                <p>Recent advancements in insulin delivery systems have greatly improved diabetes management. Innovations include:</p>
+                <ul>
+                    <li><strong>Insulin Pumps:</strong> These devices deliver continuous insulin through a small catheter, reducing the need for multiple daily injections.</li>
+                    <li><strong>Closed-Loop Systems:</strong> Also known as artificial pancreas systems, these devices combine insulin pumps with continuous glucose monitors to automatically adjust insulin delivery based on blood sugar levels.</li>
+                    <li><strong>Smart Insulin Pens:</strong> These pens track insulin doses and can sync with mobile apps to provide reminders and data analysis.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    💉
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">
+                    📈
+                </div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>Continuous Glucose Monitoring (CGM)</h2>
+                <p>CGM systems provide real-time blood glucose readings, allowing for more precise management of diabetes. Key features include:</p>
+                <ul>
+                    <li><strong>Real-Time Monitoring:</strong> CGMs offer continuous glucose readings throughout the day and night, helping to detect fluctuations and prevent extreme highs and lows.</li>
+                    <li><strong>Alerts and Alarms:</strong> Users receive alerts when their glucose levels are too high or too low, enabling quick action to prevent complications.</li>
+                    <li><strong>Data Integration:</strong> Data from CGMs can be integrated with insulin pumps and mobile apps for comprehensive diabetes management.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Emerging Diabetes Medications</h2>
+                <p>New medications are being developed to improve blood sugar control and address complications associated with diabetes:</p>
+                <ul>
+                    <li><strong>SGLT2 Inhibitors:</strong> These drugs help lower blood glucose by preventing the reabsorption of glucose in the kidneys.</li>
+                    <li><strong>GLP-1 Receptor Agonists:</strong> These medications mimic the action of the GLP-1 hormone, which increases insulin production and decreases appetite.</li>
+                    <li><strong>New Insulin Formulations:</strong> Innovations in insulin formulations, such as ultra-long-acting insulins, provide more stable blood glucose control with fewer injections.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    💊
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">
+                    🧬
+                </div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>Genetic and Personalized Medicine</h2>
+                <p>Research into genetic factors is paving the way for personalized diabetes treatment:</p>
+                <ul>
+                    <li><strong>Genetic Testing:</strong> Identifying genetic markers associated with diabetes can help tailor treatments to individual needs.</li>
+                    <li><strong>Personalized Treatment Plans:</strong> Advances in genomics allow for more customized treatment approaches, improving effectiveness and reducing side effects.</li>
+                    <li><strong>Research and Trials:</strong> Ongoing research into genetic therapies and personalized medicine continues to offer new possibilities for diabetes management.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <br>
+    <footer>
+        <p>&copy; 2024 ASK Websolutions. All rights reserved.</p>
+    </footer>
+</body>
+</html>

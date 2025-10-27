@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise and Diabetes</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1f1f1f;
+            color: #fff;
+            padding-top: 50px;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 40px;
+        }
+        .blog-heading {
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2.5rem;
+            color: #17a2b8;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .feature-icon {
+            font-size: 4rem;
+            margin: 20px auto;
+            opacity: 0.8;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .feature-icon:hover {
+            transform: scale(1.1);
+            opacity: 1;
+        }
+        .row .col-md-6 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .text-left {
+            text-align: left;
+        }
+        .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .text-left,
+        .row:nth-of-type(even) .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .feature-icon {
+            order: 1;
+            text-align: left;
+        }
+        .row:nth-of-type(even) .text-right {
+            order: 0;
+        }
+        .blog img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .blog img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #1f1f1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            border-top: #007bff solid 2px;
+        }
+        .navbar {
+            background-color: #1f1f1f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center; /* Align navbar items to the center */
+            border-bottom: #007bff 2px solid;
+        }
+    
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 0;
+            display: inline-block; /* Ensure the ul takes only necessary width */
+            width: 100%; /* Occupy full width */
+            text-align: center; /* Center align the navbar items */
+        }
+    
+        .navbar ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+    
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            transition: all 0.3s ease;
+        }
+    
+        .navbar ul li a.active,
+        .navbar ul li a:hover {
+            color: #007bff;
+        }
+        h2 {
+            color: #17a2b8;
+            font-size: 1.75rem;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        p, ul {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Diabetes Predictor</a></li>
+            <li><a href="bmi.html">BMI Calculator</a></li>
+            <li><a href="age.html">Age Calculator</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+        </ul>
+    </nav>
+    <br>
+    <br>
+    <div class="container">
+        <h1 class="blog-heading">Exercise and Diabetes</h1>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Importance of Regular Exercise</h2>
+                <p>Regular physical activity is crucial for managing diabetes and improving overall health. Exercise helps control blood sugar levels, reduces the risk of complications, and supports weight management. Incorporating both aerobic and strength-training exercises into your routine can provide significant benefits.</p>
+                <p><strong>Benefits of Exercise:</strong></p>
+                <ul>
+                    <li>Improves insulin sensitivity and glucose uptake.</li>
+                    <li>Supports weight loss and maintenance.</li>
+                    <li>Reduces the risk of cardiovascular diseases.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">🏋️‍♂️</div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">📅</div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>Creating an Exercise Routine</h2>
+                <p>Establishing a consistent exercise routine is essential for managing diabetes effectively. Aim to include a mix of cardiovascular exercises, such as walking or cycling, and strength training exercises, such as weight lifting or resistance training. Set achievable goals and gradually increase the intensity and duration of your workouts.</p>
+                <p><strong>Tips for Success:</strong></p>
+                <ul>
+                    <li>Set realistic exercise goals and track your progress.</li>
+                    <li>Mix different types of exercises to keep things interesting.</li>
+                    <li>Consult with a fitness professional to tailor your routine.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Monitoring Your Blood Sugar Levels</h2>
+                <p>It's important to monitor your blood sugar levels before and after exercise. Physical activity can cause fluctuations in blood glucose levels, so checking your levels can help you manage them effectively. Adjust your medication and food intake as needed based on your readings.</p>
+                <p><strong>Monitoring Tips:</strong></p>
+                <ul>
+                    <li>Check your blood sugar levels before starting exercise.</li>
+                    <li>Carry a snack or glucose tablets during workouts.</li>
+                    <li>Monitor levels after exercise to ensure they remain stable.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">🩸</div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">💪</div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>Consulting Healthcare Professionals</h2>
+                <p>Before starting any new exercise program, it's important to consult with your healthcare provider, especially if you have any pre-existing health conditions. They can provide guidance on how to exercise safely and effectively based on your individual needs and health status.</p>
+                <p><strong>Consultation Tips:</strong></p>
+                <ul>
+                    <li>Discuss your exercise plans with your doctor.</li>
+                    <li>Seek advice on managing diabetes during physical activity.</li>
+                    <li>Adjust your exercise routine based on medical recommendations.</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Ask Websolutions. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precautions Against Diabetes</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1f1f1f;
+            color: #fff;
+            padding-top: 50px;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 40px;
+        }
+        .blog-heading {
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2.5rem;
+            color: #17a2b8;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .feature-icon {
+            font-size: 4rem;
+            margin: 20px auto;
+            opacity: 0.8;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .feature-icon:hover {
+            transform: scale(1.1);
+            opacity: 1;
+        }
+        .row .col-md-6 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .text-left {
+            text-align: left;
+        }
+        .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .text-left,
+        .row:nth-of-type(even) .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .feature-icon {
+            order: 1;
+            text-align: left;
+        }
+        .row:nth-of-type(even) .text-right {
+            order: 0;
+        }
+        .blog img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .blog img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #1f1f1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            border-top: #007bff solid 2px;
+        }
+        .navbar {
+            background-color: #1f1f1f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center; /* Align navbar items to the center */
+            border-bottom: #007bff 2px solid;
+        }
+    
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 0;
+            display: inline-block; /* Ensure the ul takes only necessary width */
+            width: 100%; /* Occupy full width */
+            text-align: center; /* Center align the navbar items */
+        }
+    
+        .navbar ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+    
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            transition: all 0.3s ease;
+        }
+    
+        .navbar ul li a.active,
+        .navbar ul li a:hover {
+            color: #007bff;
+        }
+        h2 {
+            color: #17a2b8;
+            font-size: 1.75rem;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        p, ul {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Diabetes Predictor</a></li>
+                <li><a href="bmi.html">BMI Calculator</a></li>
+                <li><a href="age.html">Age Calculator</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+            </ul>
+        </nav>
+    </div>
+    <br>
+    <br>
+    <div class="container">
+        <h1 class="blog-heading">Precautions Against Diabetes</h1>
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Maintain a Healthy Diet</h2>
+                <p>A balanced diet rich in fruits, vegetables, whole grains, lean proteins, and healthy fats is crucial in managing blood sugar levels. Avoid sugary beverages, processed foods, and excessive consumption of refined carbohydrates. Portion control and mindful eating habits can help regulate glucose levels and support overall health.</p>
+                <p><strong>Key Points:</strong></p>
+                <ul>
+                    <li>Eat a variety of nutrient-dense foods.</li>
+                    <li>Monitor portion sizes to prevent overeating.</li>
+                    <li>Limit intake of sugary and processed foods.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    🍎
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">
+                    🏋️‍♂️
+                </div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>Regular Physical Activity</h2>
+                <p>Engaging in regular physical exercise improves insulin sensitivity and helps control weight, a key factor in diabetes prevention. Aim for at least 150 minutes of moderate-intensity aerobic activity per week, such as brisk walking, swimming, or cycling, supplemented with strength training exercises.</p>
+                <p><strong>Exercise Tips:</strong></p>
+                <ul>
+                    <li>Incorporate both cardio and strength training into your routine.</li>
+                    <li>Choose activities you enjoy to stay motivated.</li>
+                    <li>Consult with a fitness professional for personalized plans.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Monitor Blood Sugar Levels</h2>
+                <p>Regular monitoring of blood glucose levels is essential for individuals at risk of diabetes or already diagnosed. It helps track changes, identify patterns, and adjust treatment plans accordingly. Consult healthcare professionals for guidance on monitoring frequency and techniques.</p>
+                <p><strong>Monitoring Guidelines:</strong></p>
+                <ul>
+                    <li>Use a reliable blood glucose meter.</li>
+                    <li>Record your readings regularly for analysis.</li>
+                    <li>Discuss your results with your healthcare provider.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    🩺
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">
+                    ⚖️
+                </div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>Maintain a Healthy Weight</h2>
+                <p>Being overweight or obese increases the risk of diabetes. Achieving and maintaining a healthy weight through diet and exercise reduces insulin resistance and promotes overall well-being. Set realistic weight goals and seek support from healthcare providers for personalized weight management strategies.</p>
+                <p><strong>Weight Management Tips:</strong></p>
+                <ul>
+                    <li>Set achievable weight goals.</li>
+                    <li>Track your progress and make adjustments as needed.</li>
+                    <li>Seek guidance from dietitians and fitness experts.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Avoid Smoking and Limit Alcohol</h2>
+                <p>Smoking exacerbates insulin resistance and increases the risk of cardiovascular complications associated with diabetes. Quitting smoking and avoiding exposure to tobacco smoke are critical steps in diabetes prevention. Limit alcohol consumption to moderate levels, as excessive alcohol intake can affect blood sugar control.</p>
+                <p><strong>Health Tips:</strong></p>
+                <ul>
+                    <li>Seek support to quit smoking.</li>
+                    <li>Monitor alcohol consumption and keep it moderate.</li>
+                    <li>Consult healthcare professionals for personalized advice.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    🚭
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <footer>
+        <p>&copy; 2024 ASK Websolutions. All rights reserved.</p>
+    </footer>
+</body>
+</html>

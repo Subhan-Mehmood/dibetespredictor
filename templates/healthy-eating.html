@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Eating for Diabetes</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1f1f1f;
+            color: #fff;
+            padding-top: 50px;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 40px;
+        }
+        .blog-heading {
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2.5rem;
+            color: #17a2b8;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .feature-icon {
+            font-size: 4rem;
+            margin: 20px auto;
+            opacity: 0.8;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .feature-icon:hover {
+            transform: scale(1.1);
+            opacity: 1;
+        }
+        .row .col-md-6 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .text-left {
+            text-align: left;
+        }
+        .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .text-left,
+        .row:nth-of-type(even) .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .feature-icon {
+            order: 1;
+            text-align: left;
+        }
+        .row:nth-of-type(even) .text-right {
+            order: 0;
+        }
+        .blog img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .blog img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #1f1f1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            border-top: #007bff solid 2px;
+        }
+        .navbar {
+            background-color: #1f1f1f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center; /* Align navbar items to the center */
+            border-bottom: #007bff 2px solid;
+        }
+    
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 0;
+            display: inline-block; /* Ensure the ul takes only necessary width */
+            width: 100%; /* Occupy full width */
+            text-align: center; /* Center align the navbar items */
+        }
+    
+        .navbar ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+    
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            transition: all 0.3s ease;
+        }
+    
+        .navbar ul li a.active,
+        .navbar ul li a:hover {
+            color: #007bff;
+        }
+        h2 {
+            color: #17a2b8;
+            font-size: 1.75rem;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        p, ul {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Diabetes Predictor</a></li>
+            <li><a href="bmi.html">BMI Calculator</a></li>
+            <li><a href="age.html">Age Calculator</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+        </ul>
+    </nav>
+    <br>
+    <br>
+    <div class="container">
+        <h1 class="blog-heading">Healthy Eating for Diabetes</h1>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Understanding Carbohydrates</h2>
+                <p>Carbohydrates have a significant impact on blood sugar levels. It's important to choose the right type of carbohydrates to manage diabetes effectively. Opt for whole grains, fruits, and vegetables instead of refined carbs and sugary foods. Carbohydrate counting can help you regulate your intake and maintain stable blood glucose levels.</p>
+                <p><strong>Healthy Carbohydrate Choices:</strong></p>
+                <ul>
+                    <li>Whole grains like brown rice, quinoa, and oats.</li>
+                    <li>Fruits such as berries, apples, and oranges.</li>
+                    <li>Non-starchy vegetables like spinach, broccoli, and peppers.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    🍎
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">
+                    🥦
+                </div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>Incorporating Protein into Your Diet</h2>
+                <p>Protein helps with muscle repair and maintaining a feeling of fullness. Including lean proteins in your diet can aid in managing blood sugar levels and provide essential nutrients. Choose sources like chicken, fish, beans, and tofu for a balanced approach.</p>
+                <p><strong>Protein-Rich Foods:</strong></p>
+                <ul>
+                    <li>Skinless poultry and fish.</li>
+                    <li>Legumes such as lentils, chickpeas, and black beans.</li>
+                    <li>Low-fat dairy products like yogurt and cheese.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Healthy Fats and Their Benefits</h2>
+                <p>Fats are an important part of a balanced diet, but it's essential to choose healthy fats. Incorporate sources of unsaturated fats, such as avocados, nuts, and olive oil, while limiting saturated and trans fats found in fried and processed foods. Healthy fats can help improve heart health and support overall well-being.</p>
+                <p><strong>Sources of Healthy Fats:</strong></p>
+                <ul>
+                    <li>Avocados and olive oil.</li>
+                    <li>Nuts and seeds like almonds and chia seeds.</li>
+                    <li>Fatty fish such as salmon and mackerel.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    🥑
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">
+                    💧
+                </div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>The Importance of Hydration</h2>
+                <p>Staying hydrated is crucial for managing diabetes and overall health. Water is the best choice for hydration, as sugary drinks can lead to spikes in blood glucose levels. Aim to drink plenty of water throughout the day and limit your intake of caffeinated and alcoholic beverages.</p>
+                <p><strong>Hydration Tips:</strong></p>
+                <ul>
+                    <li>Drink at least 8 glasses of water a day.</li>
+                    <li>Carry a reusable water bottle with you.</li>
+                    <li>Avoid sugary and caffeinated drinks.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Planning Balanced Meals</h2>
+                <p>Planning balanced meals that include a mix of carbohydrates, proteins, and healthy fats can help manage diabetes effectively. Use portion control and meal planning strategies to ensure you're meeting your nutritional needs while keeping blood sugar levels stable.</p>
+                <p><strong>Meal Planning Tips:</strong></p>
+                <ul>
+                    <li>Include a variety of food groups in each meal.</li>
+                    <li>Use a plate model to guide portion sizes.</li>
+                    <li>Prepare meals in advance to avoid unhealthy choices.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    🍽️
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Ask Websolutions. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

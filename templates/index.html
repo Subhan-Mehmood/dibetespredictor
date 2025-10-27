@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diabetes Prediction</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1f1f1f;
+            color: #fff;
+            padding-top: 50px;
+            font-family: 'Roboto', sans-serif;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+        }
+        .form-heading {
+            margin-bottom: 30px;
+        }
+        .accuracy {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            color: #d3d3d3;
+        }
+        .btn-primary {
+            background-color: #17a2b8;
+            border-color: #17a2b8;
+        }
+        .btn-primary:hover {
+            background-color: #138496;
+            border-color: #138496;
+        }
+        .alert-info {
+            background-color: #2a2a2a;
+            color: #17a2b8;
+            border-color: #17a2b8;
+        }
+        .btn-inline {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px; /* Adjust spacing */
+        }
+        .btn-inline .btn {
+            margin-left: 10px;
+        }
+        .text-danger {
+            color: red;
+        }
+        .text-success {
+            color: green;
+        }
+        .navbar {
+            background-color: #1f1f1f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center; /* Align navbar items to the center */
+            border-bottom: #007bff 2px solid;
+        }
+    
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 0;
+            display: inline-block; /* Ensure the ul takes only necessary width */
+            width: 100%; /* Occupy full width */
+            text-align: center; /* Center align the navbar items */
+        }
+    
+        .navbar ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+    
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            transition: all 0.3s ease;
+        }
+    
+        .navbar ul li a.active,
+        .navbar ul li a:hover {
+            color: #007bff;
+        }
+    
+        .content {
+            margin-top: 80px;
+            text-align: center;
+            padding: 20px;
+        }
+    
+        footer {
+            background-color: #1f1f1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            bottom: 0;
+            border-top: #007bff solid 2px;
+            position: fixed;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html" class="active">Diabetes Predictor</a></li>
+                <li><a href="bmi.html">BMI Calculator</a></li>
+                <li><a href="age.html">age Calculator</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+            </ul>
+        </nav>
+    </div>
+    <br>
+    <br>
+    <div class="container">
+        <h1 class="text-center form-heading">Diabetes Prediction</h1>
+        <div class="text-center accuracy">
+            Model Accuracy: {{ accuracy_knn }}%
+        </div>
+        <form id="gender-form" class="mb-4">
+            <div class="form-group">
+                <label for="gender">Gender:</label>
+                <select class="form-control" id="gender" name="gender" required>
+                    <option value="" disabled selected>Select your gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" onclick="showForm()">Next</button>
+        </form>
+        <form id="prediction-form" action="/predict" method="post" style="display: none;">
+            <div class="form-group">
+                <label for="Pregnancies">Number of Pregnancies:</label>
+                <input type="number" class="form-control" id="Pregnancies" name="Pregnancies" step="any" required>
+            </div>
+            <div class="form-group">
+                <label for="Glucose">Glucose Level:</label>
+                <input type="number" class="form-control" id="Glucose" name="Glucose" step="any" required>
+            </div>
+            <div class="form-group">
+                <label for="BloodPressure">Blood Pressure:</label>
+                <input type="number" class="form-control" id="BloodPressure" name="BloodPressure" step="any" required>
+            </div>
+            <div class="form-group">
+                <label for="SkinThickness">Skin Thickness:</label>
+                <input type="number" class="form-control" id="SkinThickness" name="SkinThickness" step="any" required>
+            </div>
+            <div class="form-group">
+                <label for="Insulin">Insulin Level:</label>
+                <input type="number" class="form-control" id="Insulin" name="Insulin" step="any" required>
+            </div>
+            <div class="form-group">
+                <label for="BMI">BMI:</label>
+                <input type="number" class="form-control" id="BMI" name="BMI" step="any" required>
+                <br>
+                <button type="button" class="btn btn-info btn-block" onclick="openBmiCalculator()">Calculate BMI</button>
+            </div>
+            <div class="form-group">
+                <label for="Age">Age:</label>
+                <input type="number" class="form-control" id="Age" name="Age" step="any" required>
+                <br>
+                <button type="button" class="btn btn-info btn-block" onclick="openAgeCalculator()">Calculate Age</button>
+            </div>
+            <div class="form-group">
+                <label for="DiabetesPedigreeFunction">Diabetes Pedigree Function:</label>
+                <input type="number" class="form-control" id="DiabetesPedigreeFunction" name="DiabetesPedigreeFunction" step="any" required>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Predict</button>
+        </form>
+        {% if prediction_text %}
+            <div class="alert alert-info mt-4" role="alert">
+                {{ prediction_text }}
+                {% if is_diabetic %}
+                    <br>
+                    <p class="text-danger">1. Consult a healthcare professional for proper diagnosis and advice.</p>
+                    <p class="text-danger">2. Adopt a balanced diet and regular exercise routine.</p>
+                    <p class="text-danger">3. Monitor blood glucose levels regularly.</p>
+                    <p class="text-danger">4. Follow prescribed medications and treatment plans.</p>
+                    <p class="text-danger">5. Educate yourself about diabetes management.</p>
+                    <p class="text-danger">Remember, early intervention and lifestyle changes can help manage diabetes effectively.</p>
+                    <button onclick="window.location.href='blog.html'" class="btn btn-warning mt-3">Read Blogs on Diabetes Care</button>
+                {% else %}
+                    <br>
+                    <p class="text-success">CONGRATULATIONS ......!</p>
+                    <button onclick="window.location.href='blog.html'" class="btn btn-primary mt-3">Read Blogs on Diabetes Care</button>
+                {% endif %}
+            </div>
+        {% endif %}
+    </div>
+    <br>
+    <br>
+    <br>
+    <div>
+        <footer>
+            <p>&copy; 2024 Developed by Subhan Mehmood</p>
+        </footer>
+    </div>
+
+
+
+
+    <!-- Bootstrap JS, Popper.js, and jQuery -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        function showForm() {
+            const gender = document.getElementById('gender').value;
+            if (gender) {
+                document.getElementById('gender-form').style.display = 'none';
+                const pregnanciesField = document.getElementById('Pregnancies');
+                if (gender === 'male') {
+                    pregnanciesField.value = 0;
+                    pregnanciesField.readOnly = true;
+                } else {
+                    pregnanciesField.value = '';
+                    pregnanciesField.readOnly = false;
+                }
+                document.getElementById('prediction-form').style.display = 'block';
+            } else {
+                alert('Please select your gender.');
+            }
+        }
+
+        function openBmiCalculator() {
+            window.location.href = 'bmi.html', '_blank'; 
+        }
+
+        function openAgeCalculator() {
+            window.location.href = 'age.html', '_blank';  
+        }
+    </script>
+</body>
+</html>

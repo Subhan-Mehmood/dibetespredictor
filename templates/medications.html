@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medications for Diabetes</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #1f1f1f;
+            color: #fff;
+            padding-top: 50px;
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            margin-bottom: 40px;
+        }
+        .blog-heading {
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2.5rem;
+            color: #17a2b8;
+            animation: fadeIn 2s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .feature-icon {
+            font-size: 4rem;
+            margin: 20px auto;
+            opacity: 0.8;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .feature-icon:hover {
+            transform: scale(1.1);
+            opacity: 1;
+        }
+        .row .col-md-6 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .text-left {
+            text-align: left;
+        }
+        .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .text-left,
+        .row:nth-of-type(even) .text-right {
+            text-align: right;
+        }
+        .row:nth-of-type(even) .feature-icon {
+            order: 1;
+            text-align: left;
+        }
+        .row:nth-of-type(even) .text-right {
+            order: 0;
+        }
+        .blog img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .blog img:hover {
+            transform: scale(1.05);
+        }
+        footer {
+            background-color: #1f1f1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            border-top: #007bff solid 2px;
+        }
+        .navbar {
+            background-color: #1f1f1f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center; /* Align navbar items to the center */
+            border-bottom: #007bff 2px solid;
+        }
+    
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 0;
+            display: inline-block; /* Ensure the ul takes only necessary width */
+            width: 100%; /* Occupy full width */
+            text-align: center; /* Center align the navbar items */
+        }
+    
+        .navbar ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+    
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            transition: all 0.3s ease;
+        }
+    
+        .navbar ul li a.active,
+        .navbar ul li a:hover {
+            color: #007bff;
+        }
+        h2 {
+            color: #17a2b8;
+            font-size: 1.75rem;
+            animation: fadeIn 1s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        p, ul {
+            animation: fadeIn 1.5s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Diabetes Predictor</a></li>
+                <li><a href="bmi.html">BMI Calculator</a></li>
+                <li><a href="age.html">Age Calculator</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+            </ul>
+        </nav>
+    </div>
+    <br>
+    <br>
+    <div class="container">
+        <h1 class="blog-heading">Medications for Diabetes</h1>
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Insulin Therapy</h2>
+                <p>Insulin is a hormone that helps regulate blood sugar levels. For people with type 1 diabetes or advanced type 2 diabetes, insulin therapy is crucial. It comes in various forms, including:</p>
+                <ul>
+                    <li><strong>Rapid-Acting Insulin:</strong> Works quickly to manage blood sugar spikes after meals.</li>
+                    <li><strong>Short-Acting Insulin:</strong> Helps control blood sugar levels during the day.</li>
+                    <li><strong>Intermediate-Acting Insulin:</strong> Provides a longer duration of insulin coverage.</li>
+                    <li><strong>Long-Acting Insulin:</strong> Ensures a steady level of insulin throughout the day and night.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    💉
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">
+                    💊
+                </div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>Oral Medications</h2>
+                <p>Oral medications help manage blood sugar levels in people with type 2 diabetes. These medications include:</p>
+                <ul>
+                    <li><strong>Metformin:</strong> Reduces glucose production in the liver and improves insulin sensitivity.</li>
+                    <li><strong>Sulfonylureas:</strong> Stimulate the pancreas to release more insulin.</li>
+                    <li><strong>GLP-1 Receptor Agonists:</strong> Increase insulin secretion and decrease appetite.</li>
+                    <li><strong>SGLT2 Inhibitors:</strong> Prevent glucose reabsorption in the kidneys, promoting glucose excretion.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Combination Medications</h2>
+                <p>Combination medications contain a mix of different drugs to provide better blood sugar control. These combinations may include:</p>
+                <ul>
+                    <li><strong>Metformin and Sulfonylureas:</strong> Combines insulin-enhancing effects with glucose production reduction.</li>
+                    <li><strong>GLP-1 Agonists and Insulin:</strong> Combines appetite suppression with direct insulin administration.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    🔬
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-2 text-right">
+                <div class="feature-icon">
+                    📋
+                </div>
+            </div>
+            <div class="col-md-10 text-left">
+                <h2>Medication Management Tips</h2>
+                <p>Proper management of diabetes medications is essential for maintaining good health. Consider these tips:</p>
+                <ul>
+                    <li>Adhere to prescribed dosages and schedules.</li>
+                    <li>Regularly monitor blood sugar levels to assess medication effectiveness.</li>
+                    <li>Consult with healthcare providers about any side effects or concerns.</li>
+                    <li>Adjust medications as needed based on lifestyle changes or medical advice.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-9 text-left">
+                <h2>Consultation and Regular Monitoring</h2>
+                <p>Regular consultation with healthcare professionals ensures that diabetes management is on track. Regular monitoring includes:</p>
+                <ul>
+                    <li>Periodic blood tests to monitor glucose levels.</li>
+                    <li>Assessing overall health and adjusting treatment plans as necessary.</li>
+                    <li>Discussing any new symptoms or changes in health status.</li>
+                </ul>
+            </div>
+            <div class="col-md-3 text-right">
+                <div class="feature-icon">
+                    🩺
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
+    <footer>
+        <p>&copy; 2024 ASK Websolutions. All rights reserved.</p>
+    </footer>
+</body>
+</html>

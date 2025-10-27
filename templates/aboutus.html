@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - DiabetesPredictor</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #1f1f1f;
+            color: #fff;
+            padding-top: 50px;
+            font-family: 'Roboto', sans-serif;
+        }
+        h1 , h2 {
+            color: #17a2b8;
+        }
+        .navbar {
+            background-color: #1f1f1f;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+            border-bottom: #007bff 2px solid;
+        }
+        .navbar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 10px 0;
+            display: inline-block;
+            width: 100%;
+            text-align: center;
+        }
+        .navbar ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        .navbar ul li a {
+            text-decoration: none;
+            color: #fff;
+            padding: 10px 15px;
+            transition: all 0.3s ease;
+        }
+        .navbar ul li a.active,
+        .navbar ul li a:hover {
+            color: #007bff;
+        }
+        .content {
+            margin-top: 80px;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            margin-top: 80px;
+        }
+        footer {
+            background-color: #1f1f1f;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+            bottom: 0;
+            border-top: #007bff solid 2px;
+        }
+        .disclaimer {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Diabetes Predictor</a></li>
+                <li><a href="bmi.html">BMI Calculator</a></li>
+                <li><a href="age.html">Age Calculator</a></li>
+                <li><a href="blog.html">Blogs</a></li>
+                <li><a href="aboutus.html" class="active">About Us</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="container">
+        <h1 class="mb-4">About Us</h1>
+        <p>Welcome to <strong>DiabetesPredictor</strong>, your go-to platform for predicting diabetes risk, calculating Body Mass Index (BMI), and determining age based on your date of birth.</p>
+        
+        <h2 class="mt-4">Our Mission</h2>
+        <p>At DiabetesPredictor, we strive to provide users with quick and accessible tools to help them understand their health better. Our platform uses advanced machine learning algorithms to deliver accurate predictions and calculations to assist you in making informed health decisions.</p>
+        
+        <h2 class="mt-4">What We Offer</h2>
+        <ul>
+            <li><strong>Diabetes Prediction</strong>: Using a sophisticated K-Nearest Neighbors (KNN) machine learning algorithm, our system predicts whether a person is at risk of diabetes based on various health inputs.</li>
+            <li><strong>BMI Calculator</strong>: Easily calculate your Body Mass Index to understand your weight category and related health risks.</li>
+            <li><strong>Age Calculator</strong>: Determine your exact age by entering your date of birth.</li>
+        </ul>
+        
+        <h2 class="mt-4">Our Developer</h2>
+        <p>This website is developed by Subhan Mehmood, a dedicated developer with a passion for leveraging technology to improve healthcare accessibility and awareness.</p>
+        
+        <h2 class="mt-4">Disclaimer</h2>
+        <p class="disclaimer">These are predictions and can be wrong.</p>
+        
+        <p>Thank you for visiting DiabetesPredictor. We hope our tools help you in your journey towards better health.</p>
+    </div>
+    <footer>
+        <p>&copy; 2024 DiabetesPredictor. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
